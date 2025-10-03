@@ -105,7 +105,7 @@ Example output:
 
 ---
 
-## Optional: Run Inference from Python
+## Optional: Run Inference from Python (inference_checker.py, requirements.txt)
 
 You can use Triton’s Python client to test your model:
 

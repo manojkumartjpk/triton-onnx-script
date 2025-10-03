@@ -1,5 +1,5 @@
 # Use Triton base image
-ARG TRITON_VERSION=12.1.1
+ARG TRITON_VERSION=22.11
 FROM nvcr.io/nvidia/tritonserver:${TRITON_VERSION}-py3
 
 # Optional ONNX Runtime installation
